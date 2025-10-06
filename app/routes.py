@@ -14,7 +14,7 @@ def login():
       if user and user.check_password(password):
          return redirect(url_for('main.dashboard', user=username))
       else:
-         flash('Invalid credentials')
+         hash('Invalid credentials')
    return render_template('login.html', form=form)
 
 
