@@ -1,0 +1,8 @@
+flask
+flask-wtf
+flask-limiter
+flask-bcrypt
+flask-login
+argon2-cffi
+flask-sqlalchemy
+werkzeug
